@@ -1,3 +1,5 @@
+# How to obtain Polygon MATIC
+
 This [Pixel Devs](https://pixel-devs.developerdao.com/) project creates NFTs for Developer DAO members via the Polygon blockchain and requires MATIC for minting.
 
 Here are some ways of acquiring MATIC:
